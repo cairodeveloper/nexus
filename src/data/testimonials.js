@@ -1,0 +1,38 @@
+export const testimonials = [
+  {
+    id: 1,
+    name: 'Rachel Torres',
+    role: 'CTO, FinPilot Inc.',
+    initials: 'RT',
+    color: '#4F46E5',
+    rating: 5,
+    text: 'A NEXUS não só escreveu código — pensou fundo na nossa arquitetura. O dashboard de trading que construíram aguenta volumes que nem sonhávamos com o stack antigo. Time de altíssimo nível.',
+  },
+  {
+    id: 2,
+    name: 'Michael Bauer',
+    role: 'VP de Engenharia, LogiQ Systems',
+    initials: 'MB',
+    color: '#22D3EE',
+    rating: 5,
+    text: 'Avaliamos 8 fornecedores antes de escolher a NEXUS. Três meses depois entendi o porquê — qualidade de engenharia, comunicação e foco em resultado de negócio em outro patamar.',
+  },
+  {
+    id: 3,
+    name: 'Sarah Kim',
+    role: 'CEO, CareFlow Health',
+    initials: 'SK',
+    color: '#8B5CF6',
+    rating: 5,
+    text: 'Software de saúde em conformidade é difícil. A NEXUS tornou isso fluida. Apontaram riscos de compliance que nem sabíamos que existiam e entregaram antes do prazo. Impressionante.',
+  },
+  {
+    id: 4,
+    name: 'Thomas Nguyen',
+    role: 'Diretor digital, ShopMax Retail',
+    initials: 'TN',
+    color: '#10B981',
+    rating: 5,
+    text: 'A última Black Friday foi a primeira em 5 anos em que o site não caiu. A migração headless da NEXUS era exatamente o que precisávamos. O ROI pagou o projeto em 3 semanas.',
+  },
+]
